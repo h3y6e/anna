@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/ikawaha/kagome-dict/uni v1.2.7
-	github.com/ikawaha/kagome/v2 v2.11.0
+	github.com/ikawaha/kagome/v2 v2.11.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	go.etcd.io/bbolt v1.4.3
